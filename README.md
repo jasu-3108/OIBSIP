@@ -50,7 +50,6 @@ Iris_Flower_Classification/
 ├── 01_Iris_Flower_Classification.ipynb
 ├── iris_best_model.pkl
 ├── README.md
-└── screenshots/
 ```
 
 ## Learning Outcomes
